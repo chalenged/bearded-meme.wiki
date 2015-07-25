@@ -26,3 +26,18 @@ Command Documentation
 *   Game - Usage: !game [new game] - Module: Status-Game
 
     Same as status except it is used to show/change the game. Capitalization is important for the game to show up in the right category.
+*   addquote - Usage: !addquote <quote> - Module: quotes
+
+    Adds a quote to the bot. Quotes will have the date and game automatically added if those options are enabled. addquote is for users of voice rank and higher.
+*   delquote - Usage: !delquote <index> - Module: quotes
+
+    Deletes the quote at the given index. A quotes index will be said when it is added, and can be searched for using the !quote command
+*   quote - Usage: !quote [search term|index] - Module: quotes
+
+    If used with no arguments, will state a random quote. If given an index, will state the quote at that index. If given anything else, it will search through the quotes for the given text, ignoring case.
+*   quotegame - Usage: !quotegame <on/off> - Module: quotes
+
+    Will enable/disable automatic adding of games to quotes.
+*   quotedate - Usage: !quotedate <on/off> - Module: quotes
+
+    Will enable/disable automatic adding of the date to quotes.
